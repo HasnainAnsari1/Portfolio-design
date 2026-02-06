@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnain Ansari | Front-End Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Hasnain Ansari</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="hero-title">Hasnain Ansari</h1>
+            <h2 class="hero-subtitle">Front-End Web Developer</h2>
+            <p class="hero-description">I create responsive, accessible, and visually engaging web experiences.</p>
+            <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        </div>
+    </section>
+
+    
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate front-end developer with 3+ years of experience creating responsive websites and web applications. I specialize in writing clean, semantic HTML and efficient CSS to build user-friendly interfaces.</p>
+                    <p>My approach combines technical expertise with an eye for design, ensuring every project is both functional and visually appealing across all devices.</p>
+                </div>
+                <div class="skills">
+                    <h3 class="skills-title">My Skills</h3>
+                    <ul class="skills-list">
+                        <li>HTML5 & Semantic Markup</li>
+                        <li>CSS3, Flexbox & Grid</li>
+                        <li>Responsive & Mobile-First Design</li>
+                        <li>Cross-Browser Compatibility</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>UI/UX Best Practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Work</h2>
+            <div class="portfolio-grid">
+                
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-commerce Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Modern E-Commerce Site</h3>
+                        <p class="project-description">A fully responsive e-commerce website with product filtering, cart functionality, and checkout process.</p>
+                    </div>
+                </article>
+
+                
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Travel Blog">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Travel Blog Platform</h3>
+                        <p class="project-description">A visually rich blog platform with interactive maps, photo galleries, and responsive typography.</p>
+                    </div>
+                </article>
+
+                
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Task Manager">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Task Management Dashboard</h3>
+                        <p class="project-description">A productivity dashboard with drag-and-drop functionality, progress tracking, and team collaboration features.</p>
+                    </div>
+                </article>
+
+                
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Analytics Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Data Analytics Dashboard</h3>
+                        <p class="project-description">An interactive dashboard with data visualization, real-time charts, and customizable reporting modules.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="contact-intro">Have a project in mind? Let's discuss how we can work together.</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">&copy; 2026 Hasnain Ansari. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
